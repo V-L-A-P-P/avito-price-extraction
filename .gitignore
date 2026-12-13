@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!requirements.txt
+!solution.ipynb
+!assets/
+!assets/pipeline.svg
+!assets/results.svg
